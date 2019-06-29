@@ -1,1 +1,2 @@
-Welcome to the ArduinoPcInfo wiki!
+Welcome to the Hardware-Monitor
+ wiki!
